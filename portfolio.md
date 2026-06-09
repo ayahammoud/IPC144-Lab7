@@ -2,13 +2,14 @@
 # My Portfolio
 
 ## ## About Me
-Name: [Your Name]
+Name: Aya Hammoud
 Major: Computer Science
 
 ## Skills
-- Programming: C++, JavaScript
+- Programming: Python, Java, C++, JavaScript
 - Git: Advanced
 - Database: SQL
+- Web Development: HTML, CSS
 
 ## Projects
 - Project 1: TBD
