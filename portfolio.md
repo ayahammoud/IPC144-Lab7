@@ -1,0 +1,17 @@
+
+# My Portfolio
+
+## ## About Me
+Name: [Your Name]
+Major: Computer Science
+
+## Skills
+- Programming: Basic
+- Git: Learning
+
+## Projects
+- Project 1: TBD
+- Project 2: TBD
+
+## Contact
+Email: student@universitty.edu
